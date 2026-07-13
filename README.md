@@ -16,13 +16,13 @@ Here are some ideas to get you started:
 --># Hi, I'm Sara Azouggagh 👋
 ### Engineering Student | Applied Mathematics & Machine Learning
 
-I focus on the intersection of **Mathematical Rigor** and **Life Sciences**, leveraging AI to solve complex biological problems.
+I focus on the intersection of **Mathematical Rigor** and **Life Sciences**, leveraging AI to solve complex problems.
 
 ---
 
 ### 🧬 Core Expertise
 
-* **⚙️ Engineering:** Applying structured systems thinking to technical and biological challenges.
+
 * **📈 Applied Mathematics:** Focused on optimization, stochastic modeling, and data analysis.
 * **🤖 Machine Learning:** Developing deep learning architectures for Medical Imaging and Bio-IT.
 
